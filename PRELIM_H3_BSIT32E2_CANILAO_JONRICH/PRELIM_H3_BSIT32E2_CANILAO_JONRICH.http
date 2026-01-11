@@ -1,0 +1,6 @@
+@PRELIM_H3_BSIT32E2_CANILAO_JONRICH_HostAddress = http://localhost:5089
+
+GET {{PRELIM_H3_BSIT32E2_CANILAO_JONRICH_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
